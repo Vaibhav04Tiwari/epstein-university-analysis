@@ -10,7 +10,7 @@ function App() {
   const [selectedRow, setSelectedRow] = useState(null);
 
   useEffect(() => {
-    fetch('/extracted_data.json')
+    fetch(`${import.meta.env.BASE_URL}extracted_data.json`)
       .then((res) => res.json())
       .then((jsonData) => {
         setData(jsonData);
